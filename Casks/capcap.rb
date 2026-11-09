@@ -1,6 +1,6 @@
 cask "capcap" do
-  version "1.7.23"
-  sha256 "ecf2e8a243d5b723769b3978cf053ddecfe0e284555416b2ddb8bec4c2cbf7c5"
+  version "1.7.25"
+  sha256 "16eca7793d499c8026b701f5e0b75f24af2f1d95959e29c03be707cb9e147a7f"
 
   url "https://github.com/realskyrin/capcap/releases/download/release-v#{version}/capcap-#{version}-macos.zip"
   name "capcap"
